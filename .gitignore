@@ -1,0 +1,24 @@
+# Secrets — never commit these. A HANDOFF.md should describe state, not hold keys.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets/
+*secret*
+*credentials*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Obsidian (if your workspace doubles as a vault)
+.obsidian/
+
+# If you prefer to keep your handoff state OUT of git (personal, not shared),
+# uncomment the line below. By default handoffs ARE committed so they travel
+# with the repo and your team can read them.
+# HANDOFF.md
+# **/HANDOFF.md
